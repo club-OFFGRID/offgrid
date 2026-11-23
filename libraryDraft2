@@ -1,0 +1,111 @@
+<style>
+  body {
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+  }
+</style>
+
+<h1>OFFGRID / Library Draft II</h1>
+<a href="https://github.com/club-OFFGRID" target="_blank">This is an example hyperlink, add more below within the code</a>
+<br>
+
+<p1> This is the site that will be hosted upon the Raspberry Pi containing the educational/medical/etc(.) resources</p1>
+
+<div style="height: 60px;"></div>
+<p1> Enter the website and your name in the code !! (Another example:)</p1>
+<br>
+<a href="http://healthit.gov/">Healthit.gov - Kae</a><br>
+<a href ="https://thesurvivaluniversity.com/survival-tips/">SurvivalUniversity.com - Ali </a><br>
+<a href="https://www.hhs.gov/">Hhs.gov - Ali</a><br>
+<a href="https://www.cdc.gov/winter-weather/prevention/index.html">Cdc.gov - Ali</a><br>
+<a href="https://www.funbrain.com/">Funbrain.com - Ali</a><br>
+<a href="https://ultimatesurvivaltips.com/?srsltid=AU7gw4XgQEMfEf2M3jfZ5Uo-8dlD9vRbS_m2kqlQ2vh37LffBeabNvz0">Ultimatsurvivaltips.com - Ali</a><br>
+<a href="https://libguides.lib.msu.edu/c.php?g=95618&p=624390">Libguides.com - Ali</a><br>
+<a href="https://theprepperjournal.com/">Theprepperjournal.com - Ali</a<br>
+<a href="https://www.fda.gov/">Fda.gov - Ali</a><br>
+<a href="https://www.ready.gov/">Ready.gov - Ali</a><br>
+<a href="https://www.health.harvard.edu/">Health.harvard.edu - Ali</a><br>
+<a href="https://ocw.mit.edu/">Mit.edu - Ali</a><br>
+<a href="https://pubmed.ncbi.nlm.nih.gov/">Pubmed.ncbi.mlm.nih.gov - Ali</a><br>
+<a href= https://www.nami.org/>nami.org<a/><br>
+<a href= https://www.heart.org/>heart.org<a/><br>
+<a href= https://www.cancer.gov/>cancer.gov<a/><br>
+<a href=https://healthcare-in-europe.com/en/home/>healthcare-in-europe.com<a/><br>
+<a href="https://foresttrailacademy.com/homeschool-science-curriculum/">foresttrialacademy.com</a><br>
+<a href="https://www.edutopia.org/article/21-learning-games-ela-classroom/">edutopia.org</a><br>
+<a href="https://www.redcross.org/take-a-class/first-aid">Redcross.org</a><br>
+<a href="https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html">Cdc.gov</a><br>
+<a href="https://www.cdc.gov/mental-health/about/index.html">Cdc.gov</a><br>
+<a href="https://www.chhs.ca.gov/care-act/?utm_source=google&utm_medium=cpc&utm_campaign=calhhs&utm_content=squizophrenia_caregivers_eng&gad_source=1&gad_campaignid=23694321110&gbraid=0AAAABCx8Q2F4k2Afp5TcGV4Q4ShcFddsT&gclid=CjwKCAjwoaLWBhAWEiwAnyitu3PxQfuEPrhOK50sGpXbLcXcFPtUgwnjq_jG9kGxNMxekosFdmC_dBoCrmUQAvD_BwE">Chhs.ca.gov</a><br>
+<a href="https://www.abcya.com/">abcya.com</a><br>
+<a href="https://www.k12.com/">k12.com</a><br>
+<a href="https://medlineplus.gov/anatomy.html">Medlineplus.gov</a><br>
+<a href="https://www.nih.gov/">Nih.gov</a><br>
+<a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">foodsafety.gov</a><br>
+<a href="https://www.reading.com/">reading.com</a><br>
+<a href="https://healthit.gov/">health.it.gov</a><br>
+<a href="https://www.studypug.com/">studypug.com</a><br>
+<a href="https://wikiedu.org/courses/pcori/">wikiedu.org</a><br>
+<a href="https://medlineplus.gov/encyclopedia.html">medlineplus.gov</a><br>
+<a href="https://rarediseases.ucla.edu/clinical-areas/cardiovascular">rarediseases.ucla.edu</a><br>
+<a href= https://undiagnosed.hms.harvard.edu/>harvard.edu<a/><br>
+<a href= https://rarediseases.org/rare-diseases/>rarediseases.org<a/><br>
+<a href= https://www.stjude.org/>stjude.org<a/><br>
+<a href="https://illustrativemathematics.org//">Illustrative Mathematics - Kae</a><br>
+<a href= https://reflex.explorelearning.com/>explorelearning.com<a/><br>
+<a href= https://moodle.com/solutions/k-12/>moodle.com<a/><br>
+<a href="https://www.abcmouse.com/abc/?8a08850bc2=T3457153489.1791586878.0385">abcmouse.com</a><br>
+<a href="https://www.theorthodontists.com.au/blog/the-different-phases-of-orthodontic-treatment">theorthodontists.com</a><br>
+<a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/">nhs.uk</a><br>
+<a href="https://medlineplus.gov/howtoimprovementalhealth.html">medlineplus.gov</a><br>
+<a href="https://frax.explorelearning.com/resources/insights/when-to-use-reflex-frax">frax.explorelearning.com</a><br>
+<a href= https://mhanational.org/resources/31-tips-to-boost-your-mental-health/>mhanational.org<a/><br>
+<a href= https://www.mayoclinic.org/>mayoclinic.org</a><br>
+<a href= https://www.nutrition.gov/>nutrition.gov</a><br>
+<a href= https://ocw.mit.edu/>ocw.mit.edu</a><br>
+<a href="https://www.samhsa.gov/mental-health">Samhsa.gov</a><br>
+<a href="https://undiagnosed.hms.harvard.edu/">Undiagnosed.hms</a><br>
+<a href= https://www.ck12.org/student/>ck12.org<a/><br>
+<a href="https://www.apa.org/education-career/guide/science">Apa.org - Ali</a><br>
+<a href="https://www.who.int/">Who.int - Ali</a><br>
+<a href="https://www.mayoclinic.org/diseases-conditions">mayoclinic.org</a><br>
+<a href="https://www.joyce.edu/blog/onlines-resources-healthcare-students/">joyce.edu</a><br>
+<a href="https://mhanational.org/resources/31-tips-to-boost-your-mental-health/">mhanational.org - Ali</a><br>
+<a href="https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf">dhs.gov - Ali</a><br>
+<a href="https://www.uwmedicine.org/">uwmedicine.org - Ali</a><br>
+<a href ="https://acceleratelearning.com/mathnation/">acceleratelearning.org</a><br>
+<a href ="https://nutritionsource.hsph.harvard.edu/">nutritionsource.hsph.harvard.edu - Ali</a><br>
+<a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health">nimh.nih.gov - Ali</a><br>
+<a href="https://moodle.com/solutions/k-12/">moodle.com - Ali</a><br>
+<a href="https://www.umms.org/ummc">umms.org - Ali</a><br>
+<a href="https://utswmed.org/">utswmed.org - Ali</a><br>
+<a href="https://www.nutritionletter.tufts.edu/">nutritionletter.tufts.edu - Ali</a><br>
+<a href="https://reflex.explorelearning.com/">reflex.explorelearning.org</a><br>
+<a href="https://www.mayoclinic.org/">mayoclinic.org</a><br>
+<a href="https://www.backpacker.com/survival/">backpacker.com</a><br>
+<a href="https://www.nsf.gov/focus-areas/mathematics/educational-resources">nsf.gov</a><br>
+<a href="https://www.wildernesscollege.com/wilderness-survival-tips-2.html">wildernesscollege.com</a><br>
+<a href="https://healthcare-in-europe.com/en/home/">healthcare-in-europe.com</a><br>
+<a href="https://gateway.euro.who.int/en/">gateway.euro.who.int</a><br>
+<a href="https://ocw.mit.edu/">ocw - kae</a><br>
+<a href="https://amplify.com//">amplify - kae</a><br>
+<a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">foodsafety - kae</a><br>
+<a href="https://radiopaedia.org/">radiopaedia.org</a><br>
+<a href=https://www.who.int>who.int</a><br>
+<a href= https://www.hhs.gov>hhs.gov</a><br>
+<a href=https://tutorial.math.lamar.edu>tutorialmath</a><br>
+<a href= https://www.luriechildrens.org/en/patients>luriechildrens.org      !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!       this link does not work !!</a><br>
+<a href="https://theprepared.com/survival-skills/">theprepared.com - kae</a><br>
+<a href= https://www.health.harvard.edu/topics/exercise-and-fitness>harvarduniversity<a/><br>
+<a href= https://www.mayoclinic.org/first-aid/first-aid-severe-bleeding/basics/art-20056661>mayoclinic.org - ruhaan<a/><br>
+<a href= https://www.verywellmind.com/psychology-4157187> verywellmind.com - ruhaan<a/><br>
+<a href= https://www.pewpewtactical.com/survival-prepping-guides/>pewpew tactical - kae<a/><br>
+<a href= https://www.britannica.com/science/human-body/britannica>britannica.com<a/><br>
+<a href= https://www.funenglishgames.com/>englishgames<a/><br>
+<a href=<br>
+<a href= https://www.starfall.com/h/index-kindergarten.php/starfall>starfall.com<a/><br>
+<a href= https://www.luriechildrens.org/en/patients-visitors/visiting-lurie-childrens/tour-the-hospital/family-community-destinations/pedersen-family-learning-center/reliable-websites-for-health-information/>luriechildrens.org - kae<a/><br>
+<a href= https://3billion.io/blog/top-9-medical-websites-doctors-should-know/>3billion.io<a/><br>    
+<a href=https://www.digitalunite.com/technology-guides/health-and-fitness/where-find-reliable-health-information-online-england-wales/>digitalunite.com - kae<a/><br>
+<a href="https://healthedcouncil.org//">healthedcouncil.org - kae</a><br>
+<a href="https://archive.nytimes.com/www.nytimes.com/search/">archived nyt</a><br>
+<a href= https://frax.explorelearning.com/resources/insights/when-to-use-reflex-frax/>explorelearning.com - ryka</a><br>
