@@ -1,12 +1,88 @@
 <!DOCTYPE html>
 <html>
 <head>
+	<style>
+    @font-face {
+        font-family: 'TurretRoadLight';
+        src: url('TurretRoad-Light.ttf') format('truetype'); 
+        font-weight: normal;
+        font-style: normal;
+
+    }
+
+    .scroll-panel {
+        display: flex;
+        gap: 20px;                
+        overflow-x: auto;         
+        white-space: nowrap;      
+        padding: 10px;
+        background-color: #0b1c1f;
+        border-radius: 5px;
+        scroll-behavior: smooth; 
+    }
+
+    .scroll-panel button {
+        flex-shrink: 0;          
+        height: 300px;
+        width: 500px;
+        border: none;
+        border-radius: 4px;
+        background-color: #2f4b47;
+        color: white;
+        font-size: 20px;
+        font-family: 'TurretRoadLight', monospace;
+        cursor: pointer;
+    }
+
+    .scroll-panel button:hover {
+        background-color: #5f7a76;
+    }
+	body {
+		background-color: #112427;
+        font-family: 'TurretRoadLight', monospace;
+    }
+    h1, h2, h3, h4, h5 {
+		color: #bdc9c5
+	}
+    h1 {
+        margin-bottom: 4px;
+    }
+    h5 {
+        margin-top: 20px;
+    }
+    a {
+		color: #86b5a5
+	}
+	</style>
     <title>OFFGRID</title>
 </head>
 <body>
+    
+    <img 
+    src="C:\Users\qwert\OneDrive\Desktop\club-test\images\OFFGRID.jpg" 
+    alt="OFFGRID"
+    style="display: block; margin: 0 auto 30px auto; width: 1750px; max-width: 100%; height: auto; border-radius: 30px; margin-top: 50px;">
 
-    <h1>Welcome to the OFFGRID Library</h1>
-    <h2>Resources</h2>
+
+    <form action="/search" method="GET" class="search-form">
+        <input type="search" name="q" placeholder="Search Resources..." aria-label="Search">
+        <button type="submit">Search</button>
+    </form>
+
+    </br>
+
+    <h2 style="font-size: 50px; margin-top: 0px; margin-bottom: 0px;">Quick Actions ᯓ</h2>
+    
+    <div class="scroll-panel">
+        <button>Open Kiwix Server</button>
+        <button>Practice Quizzes</button>
+        <button>Reference Tools</button>
+        <button>FAQs</button>
+        <button>Extras</button>
+
+    </div>
+
+   <h2>Actions</h2>
     <a href="http://10.42.0.1:8080">Open Kiwix Server (hotspot OPEN)</a>
     </br>
     <a href="http://192.168.1.82:8080">Open Kiwix Server (hotspot CLOSED: only works at kae's house)</a>
